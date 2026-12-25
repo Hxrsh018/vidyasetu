@@ -668,3 +668,20 @@ button {
     gap: 9px;
   }
 }
+.mobile-nav {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .mobile-nav {
+    position: sticky;
+    top: 65px;
+    z-index: 15;
+    display: grid;
+    gap: 4px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    background: white;
+    box-shadow: var(--shadow);
+  }
+}
